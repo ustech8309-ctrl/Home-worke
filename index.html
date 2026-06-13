@@ -1,0 +1,28 @@
+```html
+   <!DOCTYPE html>
+   <html lang="th">
+   <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>ระบบจัดการการบ้าน</title>
+       <!-- ดึง React มาใช้แบบง่ายไม่ต้องตั้งค่าเยอะ -->
+       <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+       <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+       <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+       <!-- ดึง Tailwind CSS มาใช้จัดหน้าตาให้สวยงาม -->
+       <script src="https://cdn.tailwindcss.com"></script>
+       <!-- ดึง Lucide Icons สำหรับไอคอนต่างๆ -->
+       <script src="https://unpkg.com/lucide@latest"></script>
+   </head>
+   <body class="bg-slate-50 text-slate-800 antialiased min-h-screen">
+       <div id="root"></div>
+
+       <!-- ดึงไฟล์โค้ด App.jsx ที่คุณสร้างไว้มาทำงาน -->
+       <script type="text/babel" src="App.jsx"></script>
+       <script type="text/babel">
+           // คำสั่งสั่งให้ React เริ่มทำงานในหน้าเว็บ
+           const root = ReactDOM.createRoot(document.getElementById('root'));
+           root.render(React.createElement(App));
+       </script>
+   </body>
+   </html>
